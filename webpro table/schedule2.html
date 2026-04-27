@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ole-Oleh HEHEHE</title>
+    <style>
+        /* CSS Internal */
+        body {
+            background: #d9cfc6;
+            font-family: 'Times New Roman', serif;
+        }
+
+        .main-title {
+            color: #c0392b;
+            font-size: 36px;
+            margin: 0;
+            padding-top: 10px;
+            white-space: nowrap;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+        }
+
+        .container {
+            background: white;
+            width: 650px;
+            padding: 10px;
+        }
+
+        .sub-title {
+            font-size: 12px;
+            text-align: center;
+            margin-bottom: 0px;
+        }
+
+        .table-schedule {
+            border-collapse: collapse;
+            width: 600px;
+            margin: auto;
+            background: white;
+            text-align: center;
+            font-size: 12px;
+            border: 2px ridge #c8c8c8;
+        }
+
+        .table-schedule th, .table-schedule td {
+            border: 2px ridge #c8c8c8;
+        }
+
+        .header-jam { width: 80px; height: 45px; }
+        .header-hari-1 { width: 90px; }
+        .header-hari-2 { width: 80px; }
+        .header-hari-3 { width: 110px; }
+        .header-hari-short { width: 60px; }
+
+        .cell-height { height: 30px; }
+        
+        /* Pewarnaan */
+        .bg-praktikum { background: #00E2AA; text-align: left; padding-left: 8px; vertical-align: middle; }
+        .bg-teori { background: #40eedc; vertical-align: middle; }
+        .bg-teori-left { background: #40eedc; vertical-align: middle; text-align: left; padding-left: 8px; }
+        .ishoma { background: yellow; text-align: left; padding-left: 8px; }
+    </style>
+</head>
+
+<body>
+    <h1 class="main-title">OLE-OLE HEHEHE</h1>
+
+    <div class="container">
+        <h4 class="sub-title">Jadwal Kuliah</h4>
+
+        <table class="table-schedule">
+            <tr>
+                <th rowspan="2" class="header-jam">Jam</th>
+                <th colspan="6">Hari</th>
+            </tr>
+            <tr>
+                <th class="header-hari-1">Senin</th>
+                <th class="header-hari-1">Selasa</th>
+                <th class="header-hari-2">Rabu</th>
+                <th class="header-hari-3">Kamis</th>
+                <th class="header-hari-short">Jum'at</th>
+                <th class="header-hari-short">Sabtu</th>
+            </tr>
+
+            <tr>
+                <td class="cell-height">07.00-08.00</td>
+                <td rowspan="2" class="bg-praktikum">Praktikum Web</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td rowspan="4"></td> 
+                <td rowspan="4"></td>
+            </tr>
+
+            <tr>
+                <td class="cell-height">08.00-09.00</td>
+                <td rowspan="2" class="bg-praktikum">Praktikum Java</td>
+                <td rowspan="3" class="bg-teori">Java Lanjut</td>
+                <td></td>
+                </tr>
+
+            <tr>
+                <td class="cell-height">09.00-10.00</td>
+                <td></td>
+                <td rowspan="2" class="bg-praktikum" style="text-align: center;">Praktikum Jaringan</td>
+            </tr>
+
+            <tr>
+                <td class="cell-height">10.00-11.20</td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <td class="cell-height ishoma" style="text-align: center;">11.20-13.00</td>
+                <td colspan="6" class="ishoma">Ishoma</td>
+            </tr>
+
+            <tr>
+                <td class="cell-height">13.00-14.00</td>
+                <td rowspan="2" class="bg-teori-left">Web</td>
+                <td></td>
+                <td></td>
+                <td rowspan="2" class="bg-teori-left">Jaringan</td>
+                <td rowspan="2"></td>
+                <td rowspan="2"></td>
+            </tr>
+
+            <tr>
+                <td class="cell-height">14.00-15.00</td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
